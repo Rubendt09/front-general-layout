@@ -19,7 +19,6 @@ import { SvgColor } from 'src/components/svg-color';
 export type IPostItem = {
   id: string;
   title: string;
-  coverUrl: string;
   totalViews: number;
   description: string;
   totalShares: number;
@@ -28,7 +27,6 @@ export type IPostItem = {
   postedAt: string | number | null;
   author: {
     name: string;
-    avatarUrl: string;
   };
 };
 
@@ -46,7 +44,6 @@ export function PostItem({
   const renderAvatar = (
     <Avatar
       alt={post.author.name}
-      src={post.author.avatarUrl}
       sx={{
         left: 24,
         zIndex: 9,
@@ -56,7 +53,9 @@ export function PostItem({
           top: 24,
         }),
       }}
-    />
+    >
+      {post.author.name.charAt(0).toUpperCase()}
+    </Avatar>
   );
 
   const renderTitle = (
@@ -115,17 +114,24 @@ export function PostItem({
 
   const renderCover = (
     <Box
-      component="img"
-      alt={post.title}
-      src={post.coverUrl}
       sx={{
         top: 0,
         width: 1,
         height: 1,
-        objectFit: 'cover',
         position: 'absolute',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        bgcolor: 'background.neutral',
       }}
-    />
+    >
+      <Typography
+        variant="subtitle2"
+        sx={{ px: 2, textAlign: 'center', color: 'text.disabled' }}
+      >
+        {post.title}
+      </Typography>
+    </Box>
   );
 
   const renderDate = (

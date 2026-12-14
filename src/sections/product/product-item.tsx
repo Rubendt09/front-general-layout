@@ -16,7 +16,6 @@ export type ProductItemProps = {
   name: string;
   price: number;
   status: string;
-  coverUrl: string;
   colors: string[];
   priceSale: number | null;
 };
@@ -40,17 +39,24 @@ export function ProductItem({ product }: { product: ProductItemProps }) {
 
   const renderImg = (
     <Box
-      component="img"
-      alt={product.name}
-      src={product.coverUrl}
       sx={{
         top: 0,
         width: 1,
         height: 1,
-        objectFit: 'cover',
         position: 'absolute',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        bgcolor: 'background.neutral',
       }}
-    />
+    >
+      <Typography
+        variant="subtitle2"
+        sx={{ px: 2, textAlign: 'center', color: 'text.disabled' }}
+      >
+        {product.name}
+      </Typography>
+    </Box>
   );
 
   const renderPrice = (

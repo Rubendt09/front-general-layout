@@ -16,7 +16,6 @@ import {
 export const _myAccount = {
   displayName: 'Jaydon Frankie',
   email: 'demo@gmail.cc',
-  photoURL: '/assets/images/avatar/avatar-25.webp',
 };
 
 // ----------------------------------------------------------------------
@@ -26,7 +25,6 @@ export const _users = [...Array(24)].map((_, index) => ({
   name: _fullName(index),
   company: _company(index),
   isVerified: _boolean(index),
-  avatarUrl: `/assets/images/avatar/avatar-${index + 1}.webp`,
   status: index % 4 ? 'active' : 'banned',
   role:
     [
@@ -49,7 +47,6 @@ export const _posts = [...Array(23)].map((_, index) => ({
   id: _id(index),
   title: _postTitles(index),
   description: _description(index),
-  coverUrl: `/assets/images/cover/cover-${index + 1}.webp`,
   totalViews: 8829,
   totalComments: 7977,
   totalShares: 8556,
@@ -57,8 +54,7 @@ export const _posts = [...Array(23)].map((_, index) => ({
   postedAt: _times(index),
   author: {
     name: _fullName(index),
-    avatarUrl: `/assets/images/avatar/avatar-${index + 1}.webp`,
-  },
+    },
 }));
 
 // ----------------------------------------------------------------------
@@ -82,8 +78,7 @@ export const _products = [...Array(24)].map((_, index) => {
     price: _price(index),
     name: _productNames(index),
     priceSale: setIndex % 3 ? null : _price(index),
-    coverUrl: `/assets/images/product/product-${setIndex}.webp`,
-    colors:
+      colors:
       (setIndex === 1 && COLORS.slice(0, 2)) ||
       (setIndex === 2 && COLORS.slice(1, 3)) ||
       (setIndex === 3 && COLORS.slice(2, 4)) ||
@@ -166,7 +161,6 @@ export const _notifications = [
     id: _id(1),
     title: 'Your order is placed',
     description: 'waiting for shipping',
-    avatarUrl: null,
     type: 'order-placed',
     postedAt: _times(1),
     isUnRead: true,
@@ -175,7 +169,6 @@ export const _notifications = [
     id: _id(2),
     title: _fullName(2),
     description: 'answered to your comment on the Minimal',
-    avatarUrl: '/assets/images/avatar/avatar-2.webp',
     type: 'friend-interactive',
     postedAt: _times(2),
     isUnRead: true,
@@ -184,7 +177,6 @@ export const _notifications = [
     id: _id(3),
     title: 'You have new message',
     description: '5 unread messages',
-    avatarUrl: null,
     type: 'chat-message',
     postedAt: _times(3),
     isUnRead: false,
@@ -193,7 +185,6 @@ export const _notifications = [
     id: _id(4),
     title: 'You have new mail',
     description: 'sent from Guido Padberg',
-    avatarUrl: null,
     type: 'mail',
     postedAt: _times(4),
     isUnRead: false,
@@ -202,7 +193,6 @@ export const _notifications = [
     id: _id(5),
     title: 'Delivery processing',
     description: 'Your order is being shipped',
-    avatarUrl: null,
     type: 'order-shipped',
     postedAt: _times(5),
     isUnRead: false,

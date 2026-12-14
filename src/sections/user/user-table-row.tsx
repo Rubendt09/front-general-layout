@@ -21,7 +21,6 @@ export type UserProps = {
   role: string;
   status: string;
   company: string;
-  avatarUrl: string;
   isVerified: boolean;
 };
 
@@ -57,7 +56,7 @@ export function UserTableRow({ row, selected, onSelectRow }: UserTableRowProps) 
               alignItems: 'center',
             }}
           >
-            <Avatar alt={row.name} src={row.avatarUrl} />
+            <Avatar alt={row.name}>{row.name.charAt(0).toUpperCase()}</Avatar>
             {row.name}
           </Box>
         </TableCell>

@@ -22,7 +22,6 @@ type Props = CardProps & {
   list: {
     id: string;
     title: string;
-    coverUrl: string;
     description: string;
     postedAt: string | number | null;
   }[];
@@ -76,12 +75,9 @@ function Item({ item, sx, ...other }: ItemProps) {
       ]}
       {...other}
     >
-      <Avatar
-        variant="rounded"
-        alt={item.title}
-        src={item.coverUrl}
-        sx={{ width: 48, height: 48, flexShrink: 0 }}
-      />
+      <Avatar variant="rounded" alt={item.title} sx={{ width: 48, height: 48, flexShrink: 0 }}>
+        {item.title.charAt(0).toUpperCase()}
+      </Avatar>
 
       <ListItemText
         primary={<Link color="inherit">{item.title}</Link>}

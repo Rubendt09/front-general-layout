@@ -30,7 +30,6 @@ type NotificationItemProps = {
   title: string;
   isUnRead: boolean;
   description: string;
-  avatarUrl: string | null;
   postedAt: string | number | null;
 };
 
@@ -251,9 +250,7 @@ function renderContent(notification: NotificationItemProps) {
     };
   }
   return {
-    avatarUrl: notification.avatarUrl ? (
-      <img alt={notification.title} src={notification.avatarUrl} />
-    ) : null,
+    avatarUrl: notification.title.charAt(0).toUpperCase(),
     title,
   };
 }
