@@ -1,3 +1,5 @@
+'use client';
+
 import type { IconProps } from '@iconify/react';
 
 import { useId } from 'react';

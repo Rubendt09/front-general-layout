@@ -1,3 +1,5 @@
+'use client';
+
 import type { ButtonProps } from '@mui/material/Button';
 
 import { useState, useCallback } from 'react';

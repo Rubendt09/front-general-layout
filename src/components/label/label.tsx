@@ -1,3 +1,5 @@
+'use client';
+
 import { upperFirst } from 'es-toolkit';
 
 import { mergeClasses } from 'src/utils/styles';

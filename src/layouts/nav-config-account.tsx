@@ -1,3 +1,5 @@
+'use client';
+
 import { Iconify } from 'src/components/iconify';
 
 import type { AccountPopoverProps } from './components/account-popover';

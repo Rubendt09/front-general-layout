@@ -1,3 +1,5 @@
+'use client';
+
 import { lazy, Suspense } from 'react';
 
 import { styled } from '@mui/material/styles';

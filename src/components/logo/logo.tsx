@@ -1,3 +1,5 @@
+'use client';
+
 import type { LinkProps } from '@mui/material/Link';
 
 import Link from '@mui/material/Link';
@@ -8,7 +10,6 @@ import { RouterLink } from 'src/routes/components';
 import { mergeClasses } from 'src/utils/styles';
 
 import { logoClasses } from './classes';
-import logoSvg from './logo.svg';
 
 // ----------------------------------------------------------------------
 
@@ -43,7 +44,7 @@ export function Logo({
       ]}
       {...other}
     >
-      <img src={logoSvg} alt="Logo" style={{ width: '100%', height: '100%' }} />
+      <img src="/assets/logo.svg" alt="Logo" style={{ width: '100%', height: '100%' }} />
     </LogoRoot>
   );
 }

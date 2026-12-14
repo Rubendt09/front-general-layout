@@ -1,13 +1,12 @@
 # Front General Layout
 
-Plantilla general de frontend construida con **React + Vite + Material UI**. Sirve como base para proyectos que requieran un panel administrativo con autenticación, navegación lateral y tema personalizable.
+Plantilla general de frontend construida con **React + Next.js + Material UI**. Sirve como base para proyectos que requieran un panel administrativo con autenticación, navegación lateral y tema personalizable.
 
 ## Stack
 
 - **React 18** + **TypeScript**
-- **Vite** (SWC) — bundler y dev server
+- **Next.js** (App Router) — framework y routing
 - **Material UI (MUI)** — componentes y sistema de tema
-- **React Router** — enrutamiento
 - **ApexCharts** — gráficos
 - **ESLint + Prettier** — linting y formato
 

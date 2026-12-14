@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+
 import { _posts } from 'src/_mock';
 import { CONFIG } from 'src/config-global';
 
@@ -5,12 +7,8 @@ import { BlogView } from 'src/sections/blog/view';
 
 // ----------------------------------------------------------------------
 
-export default function Page() {
-  return (
-    <>
-      <title>{`Blog - ${CONFIG.appName}`}</title>
+export const metadata: Metadata = { title: `Blog - ${CONFIG.appName}` };
 
-      <BlogView posts={_posts} />
-    </>
-  );
+export default function Page() {
+  return <BlogView posts={_posts} />;
 }

@@ -1,3 +1,5 @@
+'use client';
+
 import type { Theme, SxProps, Breakpoint } from '@mui/material/styles';
 
 import { useEffect } from 'react';

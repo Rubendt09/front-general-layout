@@ -1,29 +1,17 @@
-import 'src/global.css';
+'use client';
 
 import { useEffect } from 'react';
-
-import Fab from '@mui/material/Fab';
 
 import { usePathname } from 'src/routes/hooks';
 
 import { ThemeProvider } from 'src/theme/theme-provider';
 
-import { Iconify } from 'src/components/iconify';
-
 // ----------------------------------------------------------------------
 
-type AppProps = {
-  children: React.ReactNode;
-};
-
-export default function App({ children }: AppProps) {
+export function Providers({ children }: { children: React.ReactNode }) {
   useScrollToTop();
 
-  return (
-    <ThemeProvider>
-      {children}
-    </ThemeProvider>
-  );
+  return <ThemeProvider>{children}</ThemeProvider>;
 }
 
 // ----------------------------------------------------------------------

@@ -1,10 +1,7 @@
-import { useMemo } from 'react';
-import { useLocation } from 'react-router';
+import { usePathname as useNextPathname } from 'next/navigation';
 
 // ----------------------------------------------------------------------
 
 export function usePathname() {
-  const { pathname } = useLocation();
-
-  return useMemo(() => pathname, [pathname]);
+  return useNextPathname();
 }

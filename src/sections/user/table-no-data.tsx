@@ -1,3 +1,5 @@
+'use client';
+
 import type { TableRowProps } from '@mui/material/TableRow';
 
 import Box from '@mui/material/Box';

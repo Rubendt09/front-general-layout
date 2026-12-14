@@ -1,3 +1,5 @@
+'use client';
+
 import type { CSSObject } from '@mui/material/styles';
 
 import { styled } from '@mui/material/styles';

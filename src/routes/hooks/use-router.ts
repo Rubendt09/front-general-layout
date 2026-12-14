@@ -1,21 +1,19 @@
 import { useMemo } from 'react';
-import { useNavigate } from 'react-router';
+import { useRouter as useNextRouter } from 'next/navigation';
 
 // ----------------------------------------------------------------------
 
 export function useRouter() {
-  const navigate = useNavigate();
+  const router = useNextRouter();
 
-  const router = useMemo(
+  return useMemo(
     () => ({
-      back: () => navigate(-1),
-      forward: () => navigate(1),
-      refresh: () => navigate(0),
-      push: (href: string) => navigate(href),
-      replace: (href: string) => navigate(href, { replace: true }),
+      back: () => router.back(),
+      forward: () => router.forward(),
+      refresh: () => router.refresh(),
+      push: (href: string) => router.push(href),
+      replace: (href: string) => router.replace(href),
     }),
-    [navigate]
+    [router]
   );
-
-  return router;
 }
